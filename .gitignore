@@ -1,0 +1,16 @@
+# ignore virtual envienvironment folders
+proj_env/
+# ignore .env files
+.venv
+
+
+# ignore .zip files
+*.zip
+
+# ignore deb files
+*.deb
+
+__pycache__/
+*.pyc
+
+.env
